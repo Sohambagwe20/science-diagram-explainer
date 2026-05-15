@@ -1,9 +1,11 @@
 export const uploadToCloudinary = async (file) => {
   const formData = new FormData();
   formData.append('file', file);
-  formData.append('upload_preset', 'science_preset'); 
+  // REPLACE 'YOUR_PRESET_NAME' with your actual preset when running locally
+  formData.append('upload_preset', 'YOUR_PRESET_NAME'); 
 
-  const response = await fetch(`https://api.cloudinary.com/v1_1/dnlrkifmm/image/upload`, {
+  // REPLACE 'YOUR_CLOUD_NAME' with your actual cloud name when running locally
+  const response = await fetch(`https://api.cloudinary.com/v1_1/YOUR_CLOUD_NAME/image/upload`, {
     method: 'POST',
     body: formData,
   });
